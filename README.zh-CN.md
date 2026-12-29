@@ -1,6 +1,6 @@
-# livechat_sdk
+# livechat_sdk_plus
 
-[![pub package](https://img.shields.io/pub/v/livechat_sdk.svg)](https://pub.dev/packages/livechat_sdk)
+[![pub package](https://img.shields.io/pub/v/livechat_sdk_plus.svg)](https://pub.dev/packages/livechat_sdk_plus)
 
 [English](README.md) | 简体中文
 
@@ -25,7 +25,7 @@
 ## 安装
 
 ```bash
-flutter pub add livechat_sdk
+flutter pub add livechat_sdk_plus
 ```
 
 你需要一个 LiveChat license id，也就是聊天组件安装代码里的那串数字。然后按[接入配置](#接入配置)完成各平台的设置。
@@ -33,7 +33,7 @@ flutter pub add livechat_sdk
 ## 使用
 
 ```dart
-import 'package:livechat_sdk/livechat_sdk.dart';
+import 'package:livechat_sdk_plus/livechat_sdk_plus.dart';
 
 final livechat = LivechatSdk();
 
@@ -157,7 +157,7 @@ Package Manager 都支持。
 
 ## 从 `live_chat_plus` 迁移
 
-| `live_chat_plus` | `livechat_sdk` |
+| `live_chat_plus` | `livechat_sdk_plus` |
 | --- | --- |
 | `LiveChat().openChatWindow(licenseId: …, username: …, …)` | 先 `initialize(licenseId: …, customerInfo: …)`，再 `show()` |
 | `closeChatWindow()` | `hide()` |
@@ -167,7 +167,7 @@ Package Manager 都支持。
 
 ## 示例
 
-[示例应用](https://github.com/chenkaiHere/livechat_sdk/tree/main/example)演示了全部方法：
+[示例应用](https://github.com/chenkaiHere/livechat_sdk/tree/HEAD/example)演示了全部方法：
 
 ```bash
 cd example

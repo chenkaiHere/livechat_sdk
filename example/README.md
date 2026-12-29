@@ -1,6 +1,6 @@
-# livechat_sdk example
+# livechat_sdk_plus example
 
-Demonstrates every method of the `livechat_sdk` plugin: initialize, show, hide, update the customer
+Demonstrates every method of the `livechat_sdk_plus` plugin: initialize, show, hide, update the customer
 and sign out, with a log of the received events.
 
 ```bash

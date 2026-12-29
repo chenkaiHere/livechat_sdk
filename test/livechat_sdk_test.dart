@@ -1,8 +1,8 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:livechat_sdk/livechat_sdk.dart';
-import 'package:livechat_sdk/src/livechat_sdk_method_channel.dart';
-import 'package:livechat_sdk/src/livechat_sdk_platform_interface.dart';
+import 'package:livechat_sdk_plus/livechat_sdk_plus.dart';
+import 'package:livechat_sdk_plus/src/livechat_sdk_method_channel.dart';
+import 'package:livechat_sdk_plus/src/livechat_sdk_platform_interface.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

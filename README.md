@@ -1,8 +1,8 @@
-# livechat_sdk
+# livechat_sdk_plus
 
-[![pub package](https://img.shields.io/pub/v/livechat_sdk.svg)](https://pub.dev/packages/livechat_sdk)
+[![pub package](https://img.shields.io/pub/v/livechat_sdk_plus.svg)](https://pub.dev/packages/livechat_sdk_plus)
 
-English | [简体中文](https://github.com/chenkaiHere/livechat_sdk/blob/main/README.zh-CN.md)
+English | [简体中文](https://github.com/chenkaiHere/livechat_sdk/blob/HEAD/README.zh-CN.md)
 
 Add [LiveChat](https://www.livechat.com) customer support chat to your Flutter app. The plugin wraps
 the official, up-to-date chat widget SDKs:
@@ -26,7 +26,7 @@ This is a community plugin. It is not affiliated with or endorsed by LiveChat, I
 ## Installation
 
 ```bash
-flutter pub add livechat_sdk
+flutter pub add livechat_sdk_plus
 ```
 
 You need a LiveChat license id, which is the number in your chat widget's installation code. Then
@@ -35,7 +35,7 @@ follow the [setup](#setup) of each platform you support.
 ## Usage
 
 ```dart
-import 'package:livechat_sdk/livechat_sdk.dart';
+import 'package:livechat_sdk_plus/livechat_sdk_plus.dart';
 
 final livechat = LivechatSdk();
 
@@ -170,7 +170,7 @@ One known cause is an `email` at `example.com`, so use a different domain for te
 
 ## Migrating from `live_chat_plus`
 
-| `live_chat_plus` | `livechat_sdk` |
+| `live_chat_plus` | `livechat_sdk_plus` |
 | --- | --- |
 | `LiveChat().openChatWindow(licenseId: …, username: …, …)` | `initialize(licenseId: …, customerInfo: …)`, then `show()` |
 | `closeChatWindow()` | `hide()` |
@@ -180,7 +180,7 @@ One known cause is an `email` at `example.com`, so use a different domain for te
 
 ## Example
 
-The [example app](https://github.com/chenkaiHere/livechat_sdk/tree/main/example) exercises every method:
+The [example app](https://github.com/chenkaiHere/livechat_sdk/tree/HEAD/example) exercises every method:
 
 ```bash
 cd example

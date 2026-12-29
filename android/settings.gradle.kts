@@ -1,1 +1,1 @@
-rootProject.name = "livechat_sdk"
+rootProject.name = "livechat_sdk_plus"

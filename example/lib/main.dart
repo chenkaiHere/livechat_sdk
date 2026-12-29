@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:livechat_sdk/livechat_sdk.dart';
+import 'package:livechat_sdk_plus/livechat_sdk_plus.dart';
 
 /// Run with `flutter run --dart-define=LIVECHAT_LICENSE=<your license id>`, or
 /// enter the license in the app.

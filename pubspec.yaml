@@ -1,4 +1,4 @@
-name: livechat_sdk
+name: livechat_sdk_plus
 description: >-
   LiveChat (livechat.com) customer support chat for Flutter. Wraps the official
   chat widget SDKs for Android, iOS and Web, with typed events for messages.

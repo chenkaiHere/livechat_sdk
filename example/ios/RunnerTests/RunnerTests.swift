@@ -1,7 +1,7 @@
 import Flutter
 import XCTest
 
-@testable import livechat_sdk
+@testable import livechat_sdk_plus
 
 class RunnerTests: XCTestCase {
   private func call(_ method: String, _ arguments: Any? = nil) -> Any? {
