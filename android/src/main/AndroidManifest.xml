@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application>
+        <!-- Declared by the LiveChat SDK as well. It is an AppCompatActivity, which
+             crashes with the non-AppCompat theme of a default Flutter app. -->
+        <activity
+            android:name="com.livechatinc.chatsdk.src.presentation.LiveChatActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:theme="@style/LivechatSdkChatTheme" />
+
+        <provider
+            android:name=".LivechatSdkInitProvider"
+            android:authorities="${applicationId}.livechat_sdk.init"
+            android:exported="false" />
+    </application>
+</manifest>

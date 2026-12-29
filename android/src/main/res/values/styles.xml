@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme of the chat window. Override it in your app to customize it. -->
+    <style name="LivechatSdkChatTheme" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
